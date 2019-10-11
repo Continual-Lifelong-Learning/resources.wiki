@@ -2,6 +2,7 @@
 
 You are always welcome to improve this page by yourself without any approval!
 (Maximum: three papers, Annoucement should be done a week before the presentation)
+
 | Date | Location |     Presenter        | Paper (or Topic)           | Slides | Video | 
 |:--- |:---- |:-------------|:-------------------| --:| --:|
 | 06/04/2019 | GHC 6721 | Sanket Vaibhav Mehta | [Towards Robust Evaluations of Continual Learning](https://arxiv.org/abs/1805.09733) | [link](https://github.com/Continual-Lifelong-Learning/resources/blob/master/2019-resources/SABE_Continual_Learning.pdf)| N/A
