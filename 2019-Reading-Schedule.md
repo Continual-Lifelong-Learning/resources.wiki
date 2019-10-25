@@ -8,7 +8,7 @@ You are always welcome to improve this page by yourself without any approval!
 | 06/04/2019 | GHC 6721 | Sanket Vaibhav Mehta | [Towards Robust Evaluations of Continual Learning](https://arxiv.org/abs/1805.09733) | [link](https://github.com/Continual-Lifelong-Learning/resources/blob/master/2019-resources/SABE_Continual_Learning.pdf)| N/A
 | 07/09/2019 | GHC 6721 | Byungsoo Jeon | [Reinforcement Learning for Combinatorial Optimization](https://arxiv.org/abs/1811.06128) | [link](https://github.com/Continual-Lifelong-Learning/resources/blob/master/2019-resources/rl_for_co_survey.pdf)| N/A
 | 10/11/2019 | GHC 6721 | Everyone | Open discussion for organizing this group| N/A | N/A
-| 10/25/2019 | GHC 6721 | Byungsoo | | | N/A
+| 10/25/2019 | GHC 6721 | Byungsoo | Sample-efficient Learning in Many-goals Settings| https://github.com/Continual-Lifelong-Learning/resources/blob/master/2019-resources/HER_UVFA_191025.pdf | N/A
 | 11/08/2019 | GHC 6721 | Ashique, Sanket | | | N/A
 | 11/22/2019 | GHC 6721 | Sangkeun | | | N/A
 | 12/06/2019 | GHC 6721 | Zirui | | | N/A
