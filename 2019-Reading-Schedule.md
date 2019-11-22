@@ -10,5 +10,5 @@ You are always welcome to improve this page by yourself without any approval!
 | 10/11/2019 | GHC 6721 | Everyone | Open discussion for organizing this group| N/A | N/A
 | 10/25/2019 | GHC 6721 | Byungsoo | [Sample-efficient Learning in Many-goals Settings](https://github.com/Continual-Lifelong-Learning/resources#long-term-memory-consolidation-and-retrieval) | [link](https://github.com/Continual-Lifelong-Learning/resources/blob/master/2019-resources/HER_UVFA_191025.pdf) | N/A
 | 11/08/2019 | GHC 6721 | Ashique, Sanket | [Memory-based Parameter Adaptation](https://github.com/Continual-Lifelong-Learning/resources#long-term-memory-consolidation-and-retrieval) | [link](https://github.com/Continual-Lifelong-Learning/resources/blob/master/2019-resources/Memory_based_Parameter_Adaptation.pdf) | N/A
-| 11/22/2019 | GHC 6721 | Sangkeun | | | N/A
+| 11/22/2019 | GHC 6721 | Sangkeun | [An Empirical Study of Example Forgetting during Deep Neural Network Learning](https://github.com/Continual-Lifelong-Learning/resources#catastrophic-forgetting) | [link](https://github.com/Continual-Lifelong-Learning/resources/blob/master/2019-resources/Example_Forgetting.pdf) | N/A
 | 12/06/2019 | GHC 6721 | Zirui | | | N/A
