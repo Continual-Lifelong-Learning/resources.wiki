@@ -12,4 +12,4 @@ You are always welcome to improve this page by yourself without any approval!
 | 11/08/2019 | GHC 6721 | Ashique, Sanket | [Memory-based Parameter Adaptation](https://github.com/Continual-Lifelong-Learning/resources#long-term-memory-consolidation-and-retrieval) | [link](https://github.com/Continual-Lifelong-Learning/resources/blob/master/2019-resources/Memory_based_Parameter_Adaptation.pdf) | N/A
 | 11/22/2019 | GHC 6721 | Sangkeun | [An Empirical Study of Example Forgetting during Deep Neural Network Learning](https://github.com/Continual-Lifelong-Learning/resources#catastrophic-forgetting) | [link](https://github.com/Continual-Lifelong-Learning/resources/blob/master/2019-resources/Example_Forgetting.pdf) | N/A
 | 12/06/2019 | GHC 6721 | Zirui | | | N/A
-| 01/17/2020 | GHC 6721 | Everyone | Discussion for listing challeges in continual learning | N/A | N/A
+| 01/17/2020 | GHC 6721 | Everyone | Discussion for challeges in continual learning | N/A | N/A
