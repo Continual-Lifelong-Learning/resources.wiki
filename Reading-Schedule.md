@@ -1,4 +1,4 @@
-# Reading Schedule for 2019
+# Reading Schedule
 
 You are always welcome to improve this page by yourself without any approval!
 (Maximum: three papers, Annoucement should be done a week before the presentation)
