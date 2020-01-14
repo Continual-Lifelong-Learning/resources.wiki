@@ -1,1 +1,1 @@
-### [2019 Reading Schedule](https://github.com/Continual-Lifelong-Learning/resources/wiki/2019-Reading-Schedule)
+### [Reading Schedule](https://github.com/Continual-Lifelong-Learning/resources/wiki/Reading-Schedule)
