@@ -14,7 +14,7 @@ You are always welcome to improve this page by yourself without any approval!
 | 12/06/2019 | GHC 6721 | Zirui | Continual Learning with or without memory [[1]](https://openreview.net/pdf?id=HklBjCEKvH) [[2]](https://arxiv.org/abs/1906.00695) | [link](https://docs.google.com/presentation/d/1WOp5U1vklvFDtTZpUtiYQtyYr14cYZfZtUf8Z9KHqfg/edit?ts=5df5c46c) | N/A
 | 01/17/2020 | GHC 6721 | Everyone | Discussion for challeges in continual learning | N/A | N/A
 | 01/31/2020 | GHC 6721 | Everyone | Discussion for challeges in continual learning | N/A | N/A
-| 02/21/2020 | GHC 6721 | Byungsoo | Learning to Learn without Forgetting by Maximizing Transfer and Minimizing Interference | N/A | N/A
+| 02/21/2020 | GHC 6721 | Byungsoo | [Learning to Learn without Forgetting by Maximizing Transfer and Minimizing Interference](https://arxiv.org/abs/1810.11910) | [link](https://github.com/Continual-Lifelong-Learning/resources/blob/master/2019-resources/MER.pdf) | N/A
 | 02/28/2020 | GHC 6721 | Peter | Undecided | N/A | N/A
 | 03/13/2020 | GHC 6721 | Sangkeun | Undecided | N/A | N/A
 | 03/27/2020 | GHC 6721 | Sanket | Undecided | N/A | N/A
